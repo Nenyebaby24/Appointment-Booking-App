@@ -1,6 +1,6 @@
 import { useState } from 'react'; // Add useState
 import MainLayout from '../layouts/MainLayout';
-import CalendarView from '../components/calendar/CalendarView';
+import CalendarView from '../components/calendar/calendarView';
 import AppointmentList from '../components/calendar/AppointmentList';
 import { useAuth } from '../contexts/AuthContext';
 
