@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+/* Tailwind v4 source scanning */
+@source "./**/*.{js,ts,jsx,tsx,html}";
+
+/* Tailwind layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🔴 THIS MUST COME BEFORE ANY @apply */
+@reference utilities;
